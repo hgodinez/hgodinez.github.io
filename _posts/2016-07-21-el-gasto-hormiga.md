@@ -7,6 +7,7 @@ output:
    toc: yes
 categories: Finance
 layout: post
+description: "Café, cigarros, propinas y chicles: el gasto hormiga puede sumar más de $19,000 al año. Cuánto pesa en el ingreso de un hogar y consejos para reducirlo."
 featured_image: /images/img_posts/gastohormiga.jpg
 ---
 ## El Gasto Hormiga.

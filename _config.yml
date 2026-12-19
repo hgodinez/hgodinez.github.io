@@ -15,6 +15,7 @@
 # in the templates via {{ site.myvariable }}.
 title: Humberto Godinez
 tagline: Quant · Decision Scientist · Guiding decisions with data
+description: "Humberto Godinez — quant at Prudential Financial. Portfolio analytics, emerging markets, pension systems, and data science."
 
 author:
   name: Humberto Godinez
@@ -25,7 +26,7 @@ include: ['_pages']
 
 permalink: /:categories/:title/
 
-url: https://www.humbertogodinez.com
+url: https://humbertogodinez.com
 
 markdown: kramdown
 markdown_ext: markdown,mkdown,mkdn,mkd,md
